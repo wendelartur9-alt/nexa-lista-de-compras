@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "name": "Nexa — Lista de Compras",
+  "short_name": "Nexa",
+  "description": "Lista de compras moderna, organizada e disponível offline.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08090d",
+  "theme_color": "#08090d",
+  "categories": ["shopping", "productivity", "lifestyle"]
+}
