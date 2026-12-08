@@ -7,8 +7,12 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
   "orientation": "portrait",
   "background_color": "#08090d",
   "theme_color": "#08090d",
-  "categories": ["shopping", "productivity", "lifestyle"]
+  "categories": ["shopping", "productivity", "lifestyle"],
+  "icons": [
+    { "src": "icons/nexa.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
 }
